@@ -1,8 +1,8 @@
 hl.monitor({
   output   = "",
-  mode     = "1920x1080@120",
+  mode     = "preferred",
   position = "auto",
-  scale    = "1",
+  scale    = "2",
 })
 
 hl.env("XCURSOR_SIZE", "24")
