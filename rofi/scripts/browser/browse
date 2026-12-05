@@ -9,56 +9,57 @@ NETFLIX="Netflix"
 YOUTUBE="Youtube"
 
 declare -A SITES=(
-    ["${AMAZON_PRIME_VIDEO}"]="www.amazon.co.uk/gp/video/storefront/"
-    ["${BBC_IPLAYER}"]="https://www.bbc.co.uk/"
-    ["${CHANNEL_4}"]="www.channel4.com/"
-    ["${DISNEY_PLUS}"]="www.disneyplus.com"
-    ["${NETFLIX}"]="www.netflix.com"
-    ["${YOUTUBE}"]="www.youtube.com"
-    ["BT Mail"]="mail.bt.com"
-    ["Channel 4"]="www.channel4.com"
-    ["Chess"]="www.chess.com"
-    ["Cloudflare"]="dash.cloudflare.com"
-    ["GMail"]="mail.google.com"
-    ["Github"]="www.github.com/ChrisPJohnstone"
-    ["Google Sheets"]="sheets.google.com"
-    ["LinkedIn"]="www.linkedin.com"
-    ["Outlook"]="outlook.live.com"
-    ["Proton Mail"]="mail.proton.me"
-    ["Proxmox"]="192.168.1.50:8006"
-    ["RSS"]="miniflux.ghastly.uk"
-    ["Reddit"]="www.reddit.com"
-    ["Router"]="192.168.1.1"
-    ["Spotify"]="open.spotify.com"
-    ["Teams"]="teams.live.com"
-    ["Top Cashback"]="www.topcashback.co.uk"
-    ["Vaultwarden"]="vaultwarden.ghastly.uk"
-    ["Vinted"]="www.vinted.co.uk"
-    ["WAP"]="192.168.1.2"
-    ["WhatsApp"]="web.whatsapp.com"
-    ["iCloud"]="www.icloud.com"
+	["${AMAZON_PRIME_VIDEO}"]="www.amazon.co.uk/gp/video/storefront/"
+	["${BBC_IPLAYER}"]="https://www.bbc.co.uk/"
+	["${CHANNEL_4}"]="www.channel4.com/"
+	["${DISNEY_PLUS}"]="www.disneyplus.com"
+	["${NETFLIX}"]="www.netflix.com"
+	["${YOUTUBE}"]="www.youtube.com"
+	["BT Mail"]="mail.bt.com"
+	["Channel 4"]="www.channel4.com"
+	["Chess"]="www.chess.com"
+	["Cloudflare"]="dash.cloudflare.com"
+	["Discord"]="discord.com"
+	["GMail"]="mail.google.com"
+	["Github"]="www.github.com/ChrisPJohnstone"
+	["Google Sheets"]="sheets.google.com"
+	["LinkedIn"]="www.linkedin.com"
+	["Outlook"]="outlook.live.com"
+	["Proton Mail"]="mail.proton.me"
+	["Proxmox"]="192.168.1.50:8006"
+	["RSS"]="miniflux.ghastly.uk"
+	["Reddit"]="www.reddit.com"
+	["Router"]="192.168.1.1"
+	["Spotify"]="open.spotify.com"
+	["Teams"]="teams.live.com"
+	["Top Cashback"]="www.topcashback.co.uk"
+	["Vaultwarden"]="vaultwarden.ghastly.uk"
+	["Vinted"]="www.vinted.co.uk"
+	["WAP"]="192.168.1.2"
+	["WhatsApp"]="web.whatsapp.com"
+	["iCloud"]="www.icloud.com"
 )
 declare -A FOLLOW_UPS=(
-    ["${AMAZON_PRIME_VIDEO}"]="${SCRIPT_DIR}/browser/search_prime_video"
-    ["${BBC_IPLAYER}"]="${SCRIPT_DIR}/browser/search_bbc_iplayer"
-    ["${NETFLIX}"]="${SCRIPT_DIR}/browser/search_netflix"
-    ["${YOUTUBE}"]="${SCRIPT_DIR}/browser/search_youtube"
+	["${AMAZON_PRIME_VIDEO}"]="${SCRIPT_DIR}/browser/search_prime_video"
+	["${BBC_IPLAYER}"]="${SCRIPT_DIR}/browser/search_bbc_iplayer"
+	["${NETFLIX}"]="${SCRIPT_DIR}/browser/search_netflix"
+	["${YOUTUBE}"]="${SCRIPT_DIR}/browser/search_youtube"
 )
 declare -A OPEN_SCRIPTS=(
-    ["${CHANNEL_4}"]="${SCRIPT_DIR}/browser/open_with_vpn_off"
-    ["${DISNEY_PLUS}"]="${SCRIPT_DIR}/browser/open_with_vpn_off"
+	["${CHANNEL_4}"]="${SCRIPT_DIR}/browser/open_with_vpn_off"
+	["${DISNEY_PLUS}"]="${SCRIPT_DIR}/browser/open_with_vpn_off"
 )
 
 INPUT=$(printf '%s\n' "${!SITES[@]}" | rofi -i -dmenu -p "Browse")
 if [[ -z ${INPUT} ]]; then
-    exit 1
+	exit 1
 elif [[ -z "${SITES[${INPUT}]}" ]]; then
-    "${SCRIPT_DIR}/browser/search_ddg" "$1" "${INPUT}"
+	"${SCRIPT_DIR}/browser/search_ddg" "$1" "${INPUT}"
 elif [[ -n "${FOLLOW_UPS[${INPUT}]}" ]]; then
-    secondary_input=$("${SCRIPT_DIR}/input" "${INPUT}")
-    eval "${FOLLOW_UPS[${INPUT}]} $1 \"${secondary_input}\""
+	secondary_input=$("${SCRIPT_DIR}/input" "${INPUT}")
+	eval "${FOLLOW_UPS[${INPUT}]} $1 \"${secondary_input}\""
 elif [[ -n "${OPEN_SCRIPTS[${INPUT}]}" ]]; then
-    eval "${OPEN_SCRIPTS[${INPUT}]} $1 ${SITES[${INPUT}]}"
+	eval "${OPEN_SCRIPTS[${INPUT}]} $1 ${SITES[${INPUT}]}"
 else
-    $1 "${SITES[${INPUT}]}"
+	$1 "${SITES[${INPUT}]}"
 fi
