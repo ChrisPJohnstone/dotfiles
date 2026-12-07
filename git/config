@@ -12,9 +12,6 @@
     ; recurseSubmodules = on-demand
 [pull]
     rebase = true
-; Overwrite tags on pull
-; [remote "origin"]
-;     fetch = +refs/tags/*:refs/tags/*
 [submodule]
     recurse = true
 [log]
@@ -45,3 +42,4 @@
     tickets-in-branch = !$HOME/.config/git/scripts/tickets_in_branch
     stash-pull = !git stash && git pull && git stash pop
     fc = !$HOME/.config/git/scripts/fuzzy_checkout
+	stable = !$HOME/.config/git/scripts/find_stable

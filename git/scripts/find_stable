@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+git fetch --tags --force
+git log main --format='%d' | grep stable | sed -E 's;^.*tag: (release/[0-9]*).*$;\1;'
