@@ -3,7 +3,7 @@ SCRIPT_PATH=$(readlink -f "${BASH_SOURCE[0]}")
 SCRIPT_DIR=$(dirname "$SCRIPT_PATH")
 
 "${SCRIPT_DIR}/bash/install"
-"${SCRIPT_DIR}/kitty/install"
+"${SCRIPT_DIR}/ghostty/install"
 "${SCRIPT_DIR}/nano/install"
 "${SCRIPT_DIR}/nix/install"
 "${SCRIPT_DIR}/nvim/install"

@@ -1,0 +1,19 @@
+# Theme
+theme = solarized-dark
+font-size = 13
+
+# Disable confirm close
+confirm-close-surface = false
+
+# Clear default keybinds
+keybind = clear
+
+keybind = ctrl+shift+,=reload_config
+# Copy & Paste
+keybind = ctrl+shift+c=copy_to_clipboard
+keybind = ctrl+shift+v=paste_from_clipboard
+
+# Zoom
+keybind = ctrl+equal=increase_font_size:1
+keybind = ctrl+minus=decrease_font_size:1
+keybind = ctrl+0=reset_font_size

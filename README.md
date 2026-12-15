@@ -15,11 +15,12 @@ This section provides a brief overview of the tools and applications I use, cate
 ## Shared
 
 Tools that I use across all operating systems.
+
 - [bash](https://www.gnu.org/software/bash/) Shell
 - [firefox](https://www.firefox.com/en-US/) Web Browser
 - [git](https://git-scm.com/) Version Control System
-    - [git-delta](https://github.com/dandavison/delta) Syntax highlighting pager for git and diff output
-- [kitty](https://sw.kovidgoyal.net/kitty/) Terminal Emulator
+  - [git-delta](https://github.com/dandavison/delta) Syntax highlighting pager for git and diff output
+- [ghostty](https://ghostty.org/) Terminal Emulator
 - [nano](https://www.nano-editor.org/) Text editor
 - [nvim](https://neovim.io/) Primary text editor
 - [ripgrep](https://github.com/BurntSushi/ripgrep) Much faster grep
@@ -29,19 +30,21 @@ Tools that I use across all operating systems.
 ## MacOS
 
 Tools that I use on macOS.
+
 - [claude](https://claude.com/product/claude-code) Coding Assistant
 - [skhd](https://github.com/koekeishiya/skhd) Keyboard shortcut daemon for macOS
 
 ## Linux
 
 Tools that I use on Linux.
+
 - [calcurse](https://www.calcurse.org/) Text based calender and scheduling app
 - [gammastep](https://gitlab.com/chinstrap/gammastep) Screen color temperature controller
 - [grim](https://github.com/emersion/grim) Screenshot Utility for Wayland
 - [gtk-3.0](https://docs.gtk.org/gtk3/) GUI toolkit for Linux applications
 - [hyprland](https://hyprland.org/) Dynamic tiling window manager
-    - [hyprlock](https://github.com/hyprwm/hyprlock/) Lockscreen Utility for hyprland
-    - [hyprpaper](https://github.com/hyprwm/hyprpaper) Wallpaper Utility for hyprland
+  - [hyprlock](https://github.com/hyprwm/hyprlock/) Lockscreen Utility for hyprland
+  - [hyprpaper](https://github.com/hyprwm/hyprpaper) Wallpaper Utility for hyprland
 - [mako](https://github.com/emersion/mako) Notification daemon
 - [nemo](https://github.com/linuxmint/nemo) Graphical file browser
 - [pavucontrol](https://github.com/pulseaudio/pavucontrol) Graphical Sound Controller

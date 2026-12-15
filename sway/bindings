@@ -7,7 +7,7 @@ bindsym $mod+r                  reload
 bindsym $mod+space              exec $menu
 bindcode --release 133          exec $menu
 bindcode --release 134          exec $menu
-bindsym $mod+Return             exec kitty -e tmux new-session -A -s Home -n Home
+bindsym $mod+Return             exec ghostty -e tmux new-session -A -s Home -n Home
 bindsym $mod+q                  kill
 bindsym $mod+Shift+q            exec swaymsg exit
 bindsym $mod+s                  exec grim -g "$(slurp -d)" - | wl-copy -t image/png

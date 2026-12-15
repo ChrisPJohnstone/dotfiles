@@ -2,7 +2,7 @@
 
 configuration {
     location:                       0;
-    terminal:                       "kitty";
+    terminal:                       "ghostty";
     show-icons:                     true;
     disable-history:                false;
     click-to-exit: 		            true;
