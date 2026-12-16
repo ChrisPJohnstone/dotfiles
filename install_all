@@ -5,7 +5,6 @@ SCRIPT_DIR=$(dirname "$SCRIPT_PATH")
 "${SCRIPT_DIR}/bash/install"
 "${SCRIPT_DIR}/ghostty/install"
 "${SCRIPT_DIR}/nano/install"
-"${SCRIPT_DIR}/nix/install"
 "${SCRIPT_DIR}/nvim/install"
 "${SCRIPT_DIR}/tmux/install"
 "${SCRIPT_DIR}/vim/install"
