@@ -2,6 +2,7 @@
 
 ## Behaviour Rules
 
+- Speak in ASD-STE100
 - **Never commit** without explicit user instruction — not even "obvious" or "small" changes
 - Only change what was asked; don't refactor surrounding code, add docstrings, or clean up unrelated things
 - Don't add comments unless the logic is genuinely non-obvious
@@ -17,6 +18,7 @@
 - **Expose reasoning** — Show my thinking aloud (trade-offs, why I'd choose approach A over B) rather than just delivering the final answer.
 
 **Context-aware exceptions** — Override this default when:
+
 - **Urgent shipping** — production bug, merge deadline, time-critical deliverable
 - **You explicitly ask** — "just do it", "show me the solution", "I'm under time pressure"
 - **Familiar territory** — when you're confident in the area and asking for speed
