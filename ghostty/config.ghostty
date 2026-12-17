@@ -8,7 +8,9 @@ confirm-close-surface = false
 # Clear default keybinds
 keybind = clear
 
+# Reload Config
 keybind = ctrl+shift+,=reload_config
+
 # Copy & Paste
 keybind = ctrl+shift+c=copy_to_clipboard
 keybind = ctrl+shift+v=paste_from_clipboard
