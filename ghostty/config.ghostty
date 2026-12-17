@@ -1,6 +1,6 @@
 # Theme
 theme = solarized-dark
-font-size = 13
+font-size = 16
 
 # Disable confirm close
 confirm-close-surface = false
